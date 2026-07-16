@@ -90,8 +90,8 @@ const Footer: React.FC = () => {
               </li>
               <li className="flex items-center">
                 <Phone size={20} className="mr-2 flex-shrink-0" />
-                <a href="tel:+919940788562" className="text-gray-300 hover:text-white transition-colors">
-                  +91 99407 88562
+                <a href="tel:+918939304072" className="text-gray-300 hover:text-white transition-colors">
+                  +91 89393 04072
                 </a>
               </li>
               <li className="flex items-center">
