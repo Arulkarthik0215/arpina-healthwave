@@ -44,8 +44,13 @@ const Navbar: React.FC<NavbarProps> = ({ transparent = false }) => {
       )}
     >
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
-        <Link to="/" className="flex items-center">
-          <h1 className={cn("text-2xl font-bold transition-colors duration-300", {
+        <Link to="/" className="flex items-center gap-3">
+          <img
+            src="/favicon.jpeg"
+            alt="Arpina Solutions Logo"
+            className="h-10 w-auto rounded-md object-contain shadow-sm"
+          />
+          <h1 className={cn("text-2xl font-bold transition-colors duration-300 tracking-tight", {
             'text-white': transparent && !scrolled,
             'text-brand-700': !transparent || scrolled,
           })}>

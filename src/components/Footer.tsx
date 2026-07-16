@@ -10,7 +10,14 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Company Info */}
           <div>
-            <h3 className="text-xl font-bold mb-4">ARPINA SOLUTIONS</h3>
+            <Link to="/" className="flex items-center gap-3 mb-4 inline-flex">
+              <img
+                src="/favicon.jpeg"
+                alt="Arpina Solutions Logo"
+                className="h-10 w-auto rounded-md object-contain bg-white/10 p-0.5"
+              />
+              <h3 className="text-xl font-bold tracking-tight">ARPINA SOLUTIONS</h3>
+            </Link>
             <p className="text-gray-300 mb-4">
               Your trusted partner in BPO services, IT & software placement, and comprehensive training solutions.
             </p>
